@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Консольна гра П'ятнашки/Консольна гра П'ятнашки.vcxproj" />
+</Solution>
